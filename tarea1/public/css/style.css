@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+/*
+.dancing-script-<uniquifier> {
+  font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}*/
+
+*{
+   font-family: "Dancing Script", cursive;
+  
+
+}
+
+body{
+  background-color: rgb(211, 136, 109);
+}
+
+h1{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: rgba(187, 40, 155, 0.726);
+  font-size: 30px;
+}
+
+.parrafo{
+  color: rebeccapurple;
+  font-size: 17px;
+}
+#titulo{
+  color: rgb(29, 67, 180);
+  font-size: 30px;
+}
+.colorRojo{
+  background-color: rgb(224, 64, 64);
+  font-size: 50px;
+}
+.parrafo{ 
+  color:aqua;
+  font-size: 30px;
+}
+a{ 
+  color:black;
+  font-size: 20px;
+}
+/*
+h1{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}*/
